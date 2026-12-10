@@ -6,21 +6,14 @@
 
 <div align="center">
 
+![Awesome Cloud ERP (Mid-Market) Banner](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Cloud-ERP-Mid-Market?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-ERP-Mid-Market/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Cloud-ERP-Mid-Market?style=flat-square)](https://github.com/ishandutta2007/Awesome-Cloud-ERP-Mid-Market/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -114,7 +107,7 @@ This repository tracks the modern mid-market Cloud ERP landscape across two dist
 
 
 
-> The global Mid-Market Cloud ERP software sector exceeds **$34 billion+** in 2026 and is projected to surpass **$72 billion by 2033** (**11.2%+ CAGR**), propelled by legacy on-premise migrations, AI copilot workflows, and global tax/e-invoicing compliance. Horizontal leaders (**Oracle NetSuite**, **Microsoft Dynamics 365 Business Central**, **Sage Intacct**, **SAP Business ByDesign**, **Acumatica**) and vertical manufacturing/PSA specialists (**Epicor Kinetic**, **IFS Cloud**, **Plex Systems**, **Certinia/FinancialForce**, **SYSPRO**) dominate commercial evaluations, while open-source ERPs (**Odoo**, **ERPNext**, **iDempiere**, **Tryton**, **Metasfresh**) empower organizations to customize workflows without punitive per-seat escalation.
+> The global Mid-Market Cloud ERP software sector exceeds **$34 billion+** in 2026 and is projected to surpass **$72 billion by 2033** (**11.2%+ CAGR**), propelled by legacy on-premise migrations, AI copilot workflows, and global tax/e-invoicing compliance. The market is **moderately fragmented**—not a winner-take-all monopoly—with horizontal leaders (**Oracle NetSuite**, **Microsoft Dynamics 365 Business Central**, **Sage Intacct**, **SAP Business ByDesign**, **Acumatica**) competing alongside specialized vertical manufacturing and PSA platforms (**Epicor Kinetic**, **IFS Cloud**, **Plex Systems**, **Certinia/FinancialForce**), while open-source ERPs (**Odoo**, **ERPNext**, **iDempiere**, **Tryton**, **Metasfresh**) empower organizations to customize workflows without punitive per-seat escalation.
 
 
 
@@ -151,3 +144,54 @@ Below is a detailed comparison of commercial Mid-Market Cloud ERP platforms. Pla
 | **[Acumatica Cloud ERP](https://acumatica.com)** | **~$2B+ Est. Scale** (EQT Private Equity backed) | ☁️ Modern mid-market cloud ERP featuring consumption-based (unlimited user) licensing and open xRP customization framework. | Distribution, manufacturing, construction, retail/commerce; Financials, WMS, MRP, CRM | **Starts ~$6,396/year** (~$533/month billed annually; Essentials ~1,000 tx/month, unlimited users) | **No permanent free tier**; partner-led personalized demo and sandbox evaluation |
 
 | **[Certinia (formerly FinancialForce)](https://certinia.com)** | **~$1B+ Est. Scale** (Haveli Investments / Advent International) | 🤝 Services-as-a-Business cloud ERP and PSA platform built natively on the Salesforce platform for unified CRM-to-cash. | Consulting, IT services, SaaS professional services; PSA, Billing, Revenue Management, GL | **Quote-based** (Starts ~$75–$125+/user/month depending on PSA and Financial Management scope) | **No permanent free tier**; tailored Salesforce-native ERP & PSA demonstration |
+
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### ⭐ Top Open-Source Repositories (Ranked by Stars)
+
+| Repository | Stars | Primary Stack | Core Focus & Mid-Market Capabilities |
+|:---|:---|:---|:---|
+| **[Odoo](https://github.com/odoo/odoo)** <a href="https://github.com/odoo/odoo/stargazers"><img src="https://img.shields.io/github/stars/odoo/odoo?style=social&color=white" alt="GitHub stars"/></a> | 56,423+ | Python, PostgreSQL, JS | 🧩 Modular all-in-one ERP suite covering Accounting, MRP, WMS, CRM, eCommerce, and Project Management. |
+| **[ERPNext](https://github.com/frappe/erpnext)** <a href="https://github.com/frappe/erpnext/stargazers"><img src="https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white" alt="GitHub stars"/></a> | 42,039+ | Python (Frappe), MariaDB | 🏭 100% open-source ERP built for manufacturing, distribution, services, healthcare, and multi-company accounting. |
+| **[Lago](https://github.com/getlago/lago)** <a href="https://github.com/getlago/lago/stargazers"><img src="https://img.shields.io/github/stars/getlago/lago?style=social&color=white" alt="GitHub stars"/></a> | 10,986+ | Go, Ruby on Rails, Postgres | 💳 Open-source metering and usage-based billing engine for SaaS and API-first mid-market finance stacks. |
+| **[InvenTree](https://github.com/inventree/InvenTree)** <a href="https://github.com/inventree/InvenTree/stargazers"><img src="https://img.shields.io/github/stars/inventree/InvenTree?style=social&color=white" alt="GitHub stars"/></a> | 8,141+ | Python (Django), React | 📦 Open-source inventory management system with BOMs, part tracking, supplier management, and barcode workflows. |
+| **[Dolibarr](https://github.com/dolibarr/dolibarr)** <a href="https://github.com/dolibarr/dolibarr/stargazers"><img src="https://img.shields.io/github/stars/dolibarr/dolibarr?style=social&color=white" alt="GitHub stars"/></a> | 7,954+ | PHP, MySQL/PostgreSQL | 📊 Lightweight modular ERP & CRM for SMEs and growing mid-market teams covering invoicing, stock, and HR. |
+| **[Kill Bill](https://github.com/killbill/killbill)** <a href="https://github.com/killbill/killbill/stargazers"><img src="https://img.shields.io/github/stars/killbill/killbill?style=social&color=white" alt="GitHub stars"/></a> | 5,886+ | Java, MySQL/PostgreSQL | 🔄 Enterprise-grade open-source subscription billing and payments platform with multi-currency & plugin architecture. |
+| **[Metasfresh](https://github.com/metasfresh/metasfresh)** <a href="https://github.com/metasfresh/metasfresh/stargazers"><img src="https://img.shields.io/github/stars/metasfresh/metasfresh?style=social&color=white" alt="GitHub stars"/></a> | 2,478+ | Java, React, PostgreSQL | 🚚 Fast, high-volume open-source ERP tailored for wholesale, distribution, and food/pharma manufacturing. |
+| **[Apache OFBiz](https://github.com/apache/ofbiz-framework)** <a href="https://github.com/apache/ofbiz-framework/stargazers"><img src="https://img.shields.io/github/stars/apache/ofbiz-framework?style=social&color=white" alt="GitHub stars"/></a> | 1,179+ | Java, Groovy | 🏛️ Apache-governed enterprise automation suite with mature accounting, MRP, WMS, and eCommerce data models. |
+| **[iDempiere](https://github.com/idempiere/idempiere)** <a href="https://github.com/idempiere/idempiere/stargazers"><img src="https://img.shields.io/github/stars/idempiere/idempiere?style=social&color=white" alt="GitHub stars"/></a> | 683+ | Java (OSGi), PostgreSQL | ⚙️ Enterprise ERP/CRM/SCM platform with multi-tenant, multi-currency, and OSGi plugin extensibility. |
+| **[LedgerSMB](https://github.com/ledgersmb/LedgerSMB)** <a href="https://github.com/ledgersmb/LedgerSMB/stargazers"><img src="https://img.shields.io/github/stars/ledgersmb/LedgerSMB?style=social&color=white" alt="GitHub stars"/></a> | 583+ | Perl, PostgreSQL | 📒 PostgreSQL-backed double-entry accounting and ERP system with strict auditability and multi-currency GL. |
+| **[Tryton](https://github.com/tryton/tryton)** <a href="https://github.com/tryton/tryton/stargazers"><img src="https://img.shields.io/github/stars/tryton/tryton?style=social&color=white" alt="GitHub stars"/></a> | 249+ | Python, PostgreSQL | 🧱 Cleanly architected three-tier open-source ERP framework for financials, sales, inventory, and manufacturing. |
+
+---
+
+## Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Cloud-ERP-Mid-Market&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Cloud-ERP-Mid-Market&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Cloud ERP (Mid-Market)**! 🙏
+
+If you found this curated directory helpful:
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize or contribute your own findings
+- 📢 **Share** it with your engineering, finance, and operations teams
+- ☕ **Buy me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a Pull Request to add a new Cloud ERP platform, update pricing/valuation figures, or add an open-source ERP repository.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuation, and star-count figures are compiled from public sources and vendor benchmarks for informational purposes and may change over time. Always verify current licensing and trial terms directly with the vendor.
